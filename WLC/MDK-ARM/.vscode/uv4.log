@@ -1,0 +1,15 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'WLC'
+compiling chassis_task.c...
+..\Users\application\chassis_task.c(130): warning:  #111-D: statement is unreachable
+  	Servos_zhuaqu_preparation();
+..\Users\application\chassis_task.c(146): warning:  #111-D: statement is unreachable
+  	car_move(-120*3200/248, 0);//向左4
+..\Users\application\chassis_task.c(311): warning:  #177-D: function "chassis_read_sys_params"  was declared but never referenced
+  static void chassis_read_sys_params(chassis_TypeDef *chassis_vel, SysParams_t s)
+..\Users\application\chassis_task.c: 3 warnings, 0 errors
+linking...
+Program Size: Code=43112 RO-data=1256 RW-data=312 ZI-data=22856  
+FromELF: creating hex file...
+"WLC\WLC.axf" - 0 Error(s), 3 Warning(s).
+Build Time Elapsed:  00:00:02

@@ -1,0 +1,23 @@
+{
+    "files.associations": {
+        "bsp_usart.h": "c",
+        "emm_v5.h": "c",
+        "cmsis_os.h": "c",
+        "system.h": "c",
+        "chassis_task.h": "c",
+        "usart.h": "c",
+        "bsp_servo_pwm.h": "c",
+        "tjc_usart_hmi.h": "c",
+        "tjc_task.h": "c",
+        "main.h": "c",
+        "can.h": "c",
+        "go_m8010_motor.h": "c",
+        "gom_protocol.h": "c",
+        "dm6220_motor.h": "c",
+        "tim.h": "c",
+        "string.h": "c",
+        "arm_math.h": "c",
+        "ostream": "c",
+        "*.tcc": "c"
+    }
+}
